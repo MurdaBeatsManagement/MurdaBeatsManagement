@@ -123,4 +123,6 @@ For **beat licensing, collaborations, and business inquiries**, shop a beat stor
 
 **Chicago-born. Proud father of four. Hard-hitting production. Professional sound. Built to compete.**
 
+**🔥 The Hottest Music Production Online. Period. 🔥**
+
 </div>
