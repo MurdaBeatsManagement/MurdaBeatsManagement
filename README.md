@@ -4,8 +4,11 @@
 
 ### Hip-Hop Music Producer • Sound Designer • Entrepreneur
 
+**📍 Chicago-Born &nbsp;|&nbsp; Repping Chicago, IL**
+
 **Rocbattle Veteran &nbsp;|&nbsp; Dirty-South King 6x &nbsp;|&nbsp; Trap King 6x**
 
+[![Chicago](https://img.shields.io/badge/Chicago--Born-Repping%20Chicago%2C%20IL-41B6E6?style=for-the-badge)](https://github.com/MurdaBeatsManagement)
 [![Instagram](https://img.shields.io/badge/Instagram-%40murdabeats-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/murdabeats/)
 [![Facebook](https://img.shields.io/badge/Facebook-MurdaBeats-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/MurdaBeats)
 [![X](https://img.shields.io/badge/X-%40MurdaBeatsMgmt-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MurdaBeatsMgmt)
@@ -18,10 +21,11 @@
 
 Welcome to the official GitHub profile of **Angel Hernandez**, professionally known as **MurdaBeats**.
 
-MurdaBeats is a hip-hop music producer, sound designer, and entrepreneur dedicated to crafting hard-hitting, memorable production. A Rocbattle veteran, six-time Dirty-South King, and six-time Trap King, he brings competitive experience, discipline, and a producer's ear to every record.
+**Chicago-born and proudly repping Chicago, Illinois**, MurdaBeats is a hip-hop music producer, sound designer, and entrepreneur dedicated to crafting hard-hitting, memorable production. A Rocbattle veteran, six-time Dirty-South King, and six-time Trap King, he brings competitive experience, discipline, and a producer's ear to every record.
 
 ## 🎹 About
 
+- 📍 **Chicago-born** — proudly repping **Chicago, IL**
 - 🎹 Hip-hop music producer and sound designer known as **MurdaBeats**
 - 🏆 Rocbattle Veteran · Dirty-South King 6x · Trap King 6x
 - 💼 Entrepreneur and proud father
@@ -49,6 +53,7 @@ MurdaBeats is a hip-hop music producer, sound designer, and entrepreneur dedicat
 
 ## 🏆 Highlights
 
+- 📍 **Chicago-born — repping Chicago, IL**
 - 🏆 **Rocbattle Veteran**
 - 👑 **Dirty-South King — 6x**
 - 👑 **Trap King — 6x**
@@ -86,6 +91,6 @@ For beat licensing, collaborations, and business inquiries, visit a beat store a
 
 <div align="center">
 
-**MURDABEATS — Hard-hitting production. Professional sound. Built to compete.**
+**MURDABEATS — Chicago-born. Hard-hitting production. Professional sound. Built to compete.**
 
 </div>
