@@ -49,6 +49,10 @@ Welcome to the official GitHub profile of **Angel Hernandez**, professionally kn
 
 </div>
 
+| 🌴 West Coast VST | 🏚️ Back 2 Da Trap VST | ⚪🔴 ZERO-1 VST |
+| --- | --- | --- |
+| [![West Coast VST mock](https://raw.githubusercontent.com/MurdaBeatsManagement/west-coast-vst/main/west-coast-vst-mock.jpg)](https://github.com/MurdaBeatsManagement/west-coast-vst) | [![Back 2 Da Trap VST mock](https://raw.githubusercontent.com/MurdaBeatsManagement/back-2-da-trap-vst/main/back-2-da-trap-vst-mock.png)](https://github.com/MurdaBeatsManagement/back-2-da-trap-vst) | [![ZERO-1 VST mock](https://raw.githubusercontent.com/MurdaBeatsManagement/zero-1-vst/main/zero-1-vst-mock.png)](https://github.com/MurdaBeatsManagement/zero-1-vst) |
+
 | Project | Style | Status |
 | --- | --- | --- |
 | 🔥 [**3Hunnid Chiraq VST**](https://github.com/MurdaBeatsManagement/3hunnid-chiraq-vst-showcase) | Black/red Chicago drill synth — VST3/AU, Mac + Windows, presets, cold arps, MIDI learn, expansion sampler | 🧪 In testing — not for sale yet |
