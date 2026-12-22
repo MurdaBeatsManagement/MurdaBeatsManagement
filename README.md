@@ -2,7 +2,9 @@
 
 # 🔥 🎹 MURDABEATS 🎧 🔥
 
-### Hip-Hop Music Producer • Sound Designer • Entrepreneur
+### Hip-Hop Music Producer • BeatMaker • Beat Battler
+
+**Sound Designer • Entrepreneur**
 
 **📍 Chicago-Born &nbsp;|&nbsp; Repping Chicago, IL &nbsp;|&nbsp; Proud Father of Four**
 
@@ -23,7 +25,7 @@
 
 Welcome to the official GitHub profile of **Angel Hernandez**, professionally known as **MurdaBeats**.
 
-**Chicago-born and proudly repping Chicago, Illinois**, MurdaBeats is a hip-hop music producer, sound designer, and entrepreneur crafting hard-hitting, memorable, artist-ready production. A Rocbattle veteran, six-time Dirty-South King, and six-time Trap King, he brings competitive experience, discipline, and a producer's ear to every record.
+**Chicago-born and proudly repping Chicago, Illinois**, MurdaBeats is a hip-hop **Music Producer, BeatMaker, and Beat Battler**, as well as a sound designer and entrepreneur crafting hard-hitting, memorable, artist-ready production. A Rocbattle veteran, six-time Dirty-South King, and six-time Trap King, he brings competitive experience, discipline, and a producer's ear to every record.
 
 Above all, he is a **proud father of four children** — family is the foundation and the motivation behind the music and the business.
 
@@ -31,14 +33,15 @@ Above all, he is a **proud father of four children** — family is the foundatio
 
 - 📍 **Chicago-born** — proudly repping **Chicago, IL**
 - 👨‍👧‍👦 **Proud father of four children**
-- 🎹 Hip-hop music producer and sound designer known as **MurdaBeats**
+- 🎹 **Music Producer, BeatMaker & Beat Battler** known as **MurdaBeats**
 - 🏆 Rocbattle Veteran · Dirty-South King 6x · Trap King 6x
-- 💼 Entrepreneur building a professional music brand
+- 💼 Sound Designer and Entrepreneur building a professional music brand
 - 🎧 Focused on professional, artist-ready production and sound design
 
 ## 🔥 What I Do
 
-- 🎹 **Music Production** — hip-hop, trap, and Dirty South beats built to compete
+- 🎹 **Music Production & BeatMaking** — hip-hop, trap, and Dirty South beats built to compete
+- ⚔️ **Beat Battling** — battle-tested production, proven in competition
 - 🎛️ **Sound Design** — hard-hitting, memorable sound with a producer's ear
 - 🛒 **Beat Licensing** — professional licensing through trusted beat stores
 - 🤝 **Collaborations & Business** — artist-ready production and music business
@@ -47,6 +50,9 @@ Above all, he is a **proud father of four children** — family is the foundatio
 
 <div align="center">
 
+![Music Producer](https://img.shields.io/badge/Music-Producer-111111?style=for-the-badge)
+![BeatMaker](https://img.shields.io/badge/Beat-Maker-8B0000?style=for-the-badge)
+![Beat Battler](https://img.shields.io/badge/Beat-Battler-B8860B?style=for-the-badge)
 ![Hip-Hop Production](https://img.shields.io/badge/Hip--Hop-Production-111111?style=for-the-badge)
 ![Trap](https://img.shields.io/badge/Trap-Production-8B0000?style=for-the-badge)
 ![Dirty South](https://img.shields.io/badge/Dirty%20South-Production-B8860B?style=for-the-badge)
@@ -58,7 +64,8 @@ Above all, he is a **proud father of four children** — family is the foundatio
 
 | Area | Expertise |
 | --- | --- |
-| **Production** | Hip-hop, trap, and Dirty South production |
+| **Production** | Hip-hop, trap, and Dirty South production and beatmaking |
+| **Beat Battling** | Battle-tested, competitive production |
 | **Sound Design** | Hard-hitting, memorable, artist-ready sound |
 | **Beat Licensing** | Professional beat stores and licensing options |
 | **Music Business** | Entrepreneurship, branding, and artist services |
