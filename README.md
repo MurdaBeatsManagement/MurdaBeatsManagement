@@ -4,13 +4,13 @@
 
 ### Hip-Hop Music Producer • Sound Designer • Entrepreneur
 
-**📍 Chicago-Born &nbsp;|&nbsp; Repping Chicago, IL**
+**📍 Chicago-Born &nbsp;|&nbsp; Repping Chicago, IL &nbsp;|&nbsp; Proud Father of Four**
 
 **Rocbattle Veteran &nbsp;|&nbsp; Dirty-South King 6x &nbsp;|&nbsp; Trap King 6x**
 
 [![Chicago](https://img.shields.io/badge/Chicago--Born-Repping%20Chicago%2C%20IL-41B6E6?style=for-the-badge)](https://github.com/MurdaBeatsManagement)
 [![Instagram](https://img.shields.io/badge/Instagram-%40murdabeats-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/murdabeats/)
-[![Facebook](https://img.shields.io/badge/Facebook-MurdaBeats-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/14zzyLEYb3N/)
+[![Facebook](https://img.shields.io/badge/Facebook-OfficialMurdaBeats-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/OfficialMurdaBeats)
 [![X](https://img.shields.io/badge/X-%40MurdaBeatsMgmt-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MurdaBeatsMgmt)
 [![YouTube](https://img.shields.io/badge/YouTube-MurdaBeats-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/MurdaBeats)
 [![Rocbattle](https://img.shields.io/badge/Rocbattle-MurdaBeats-B8860B?style=for-the-badge)](https://rocbattle.com/MurdaBeats)
@@ -21,14 +21,15 @@
 
 Welcome to the official GitHub profile of **Angel Hernandez**, professionally known as **MurdaBeats**.
 
-**Chicago-born and proudly repping Chicago, Illinois**, MurdaBeats is a hip-hop music producer, sound designer, and entrepreneur dedicated to crafting hard-hitting, memorable production. A Rocbattle veteran, six-time Dirty-South King, and six-time Trap King, he brings competitive experience, discipline, and a producer's ear to every record.
+**Chicago-born and proudly repping Chicago, Illinois**, MurdaBeats is a hip-hop music producer, sound designer, and entrepreneur dedicated to crafting hard-hitting, memorable production. A Rocbattle veteran, six-time Dirty-South King, and six-time Trap King, he brings competitive experience, discipline, and a producer's ear to every record. Above all, he is a **proud father of four children** — family is the foundation and motivation behind the music and the business.
 
 ## 🎹 About
 
 - 📍 **Chicago-born** — proudly repping **Chicago, IL**
+- 👨‍👧‍👦 **Proud father of four children**
 - 🎹 Hip-hop music producer and sound designer known as **MurdaBeats**
 - 🏆 Rocbattle Veteran · Dirty-South King 6x · Trap King 6x
-- 💼 Entrepreneur and proud father
+- 💼 Entrepreneur building a professional music brand
 - 🎧 Focused on professional, artist-ready production and sound design
 
 ## 🛠️ Skills & Expertise
@@ -54,6 +55,7 @@ Welcome to the official GitHub profile of **Angel Hernandez**, professionally kn
 ## 🏆 Highlights
 
 - 📍 **Chicago-born — repping Chicago, IL**
+- 👨‍👧‍👦 **Proud father of four children**
 - 🏆 **Rocbattle Veteran**
 - 👑 **Dirty-South King — 6x**
 - 👑 **Trap King — 6x**
@@ -62,7 +64,7 @@ Welcome to the official GitHub profile of **Angel Hernandez**, professionally kn
 ## 🔗 Connect
 
 - 📸 Instagram: [@murdabeats](https://www.instagram.com/murdabeats/)
-- 📘 Facebook: [MurdaBeats](https://www.facebook.com/share/14zzyLEYb3N/)
+- 📘 Facebook: [OfficialMurdaBeats](https://www.facebook.com/OfficialMurdaBeats)
 - 𝕏 X: [@MurdaBeatsMgmt](https://x.com/MurdaBeatsMgmt)
 - ▶️ YouTube: [MurdaBeats](https://www.youtube.com/MurdaBeats)
 - 🏆 Rocbattle: [rocbattle.com/MurdaBeats](https://rocbattle.com/MurdaBeats)
@@ -91,6 +93,6 @@ For beat licensing, collaborations, and business inquiries, visit a beat store a
 
 <div align="center">
 
-**MURDABEATS — Chicago-born. Hard-hitting production. Professional sound. Built to compete.**
+**MURDABEATS — Chicago-born. Proud father of four. Hard-hitting production. Professional sound. Built to compete.**
 
 </div>
