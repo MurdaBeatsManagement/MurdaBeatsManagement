@@ -10,7 +10,7 @@
 
 [![Chicago](https://img.shields.io/badge/Chicago--Born-Repping%20Chicago%2C%20IL-41B6E6?style=for-the-badge)](https://github.com/MurdaBeatsManagement)
 [![Instagram](https://img.shields.io/badge/Instagram-%40murdabeats-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/murdabeats/)
-[![Facebook](https://img.shields.io/badge/Facebook-MurdaBeats-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/MurdaBeats)
+[![Facebook](https://img.shields.io/badge/Facebook-MurdaBeats-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/14zzyLEYb3N/)
 [![X](https://img.shields.io/badge/X-%40MurdaBeatsMgmt-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MurdaBeatsMgmt)
 [![YouTube](https://img.shields.io/badge/YouTube-MurdaBeats-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/MurdaBeats)
 [![Rocbattle](https://img.shields.io/badge/Rocbattle-MurdaBeats-B8860B?style=for-the-badge)](https://rocbattle.com/MurdaBeats)
@@ -62,7 +62,7 @@ Welcome to the official GitHub profile of **Angel Hernandez**, professionally kn
 ## 🔗 Connect
 
 - 📸 Instagram: [@murdabeats](https://www.instagram.com/murdabeats/)
-- 📘 Facebook: [MurdaBeats](https://www.facebook.com/MurdaBeats)
+- 📘 Facebook: [MurdaBeats](https://www.facebook.com/share/14zzyLEYb3N/)
 - 𝕏 X: [@MurdaBeatsMgmt](https://x.com/MurdaBeatsMgmt)
 - ▶️ YouTube: [MurdaBeats](https://www.youtube.com/MurdaBeats)
 - 🏆 Rocbattle: [rocbattle.com/MurdaBeats](https://rocbattle.com/MurdaBeats)
