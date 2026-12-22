@@ -1,19 +1,60 @@
-# MurdaBeats
+<div align="center">
 
-**Hip-Hop Music Producer | Sound Designer | Rocbattle Veteran | Dirty-South King 6x | Trap King 6x | Entrepreneur**
+# 🎹 MURDABEATS 🎧
+
+### Hip-Hop Music Producer • Sound Designer • Entrepreneur
+
+**Rocbattle Veteran &nbsp;|&nbsp; Dirty-South King 6x &nbsp;|&nbsp; Trap King 6x**
+
+[![Instagram](https://img.shields.io/badge/Instagram-%40murdabeats-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/murdabeats/)
+[![Facebook](https://img.shields.io/badge/Facebook-MurdaBeats-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/MurdaBeats)
+[![X](https://img.shields.io/badge/X-%40MurdaBeatsMgmt-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MurdaBeatsMgmt)
+[![YouTube](https://img.shields.io/badge/YouTube-MurdaBeats-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/MurdaBeats)
+[![Rocbattle](https://img.shields.io/badge/Rocbattle-MurdaBeats-B8860B?style=for-the-badge)](https://rocbattle.com/MurdaBeats)
+
+</div>
+
+---
 
 Welcome to the official GitHub profile of **Angel Hernandez**, professionally known as **MurdaBeats**.
 
 MurdaBeats is a hip-hop music producer, sound designer, and entrepreneur dedicated to crafting hard-hitting, memorable production. A Rocbattle veteran, six-time Dirty-South King, and six-time Trap King, he brings competitive experience, discipline, and a producer's ear to every record.
 
-## About
+## 🎹 About
 
 - 🎹 Hip-hop music producer and sound designer known as **MurdaBeats**
 - 🏆 Rocbattle Veteran · Dirty-South King 6x · Trap King 6x
 - 💼 Entrepreneur and proud father
 - 🎧 Focused on professional, artist-ready production and sound design
 
-## Connect
+## 🛠️ Skills & Expertise
+
+<div align="center">
+
+![Hip-Hop Production](https://img.shields.io/badge/Hip--Hop-Production-111111?style=for-the-badge)
+![Trap](https://img.shields.io/badge/Trap-Production-8B0000?style=for-the-badge)
+![Dirty South](https://img.shields.io/badge/Dirty%20South-Production-B8860B?style=for-the-badge)
+![Sound Design](https://img.shields.io/badge/Sound-Design-333333?style=for-the-badge)
+![Beat Licensing](https://img.shields.io/badge/Beat-Licensing-1DB954?style=for-the-badge)
+![Music Business](https://img.shields.io/badge/Music-Business-444444?style=for-the-badge)
+
+</div>
+
+| Area | Expertise |
+| --- | --- |
+| **Production** | Hip-hop, trap, and Dirty South production |
+| **Sound Design** | Hard-hitting, memorable, artist-ready sound |
+| **Beat Licensing** | Professional beat stores and licensing options |
+| **Music Business** | Entrepreneurship, branding, and artist services |
+
+## 🏆 Highlights
+
+- 🏆 **Rocbattle Veteran**
+- 👑 **Dirty-South King — 6x**
+- 👑 **Trap King — 6x**
+- 🎧 Professional, artist-ready production and sound design
+
+## 🔗 Connect
 
 - 📸 Instagram: [@murdabeats](https://www.instagram.com/murdabeats/)
 - 📘 Facebook: [MurdaBeats](https://www.facebook.com/MurdaBeats)
@@ -23,8 +64,28 @@ MurdaBeats is a hip-hop music producer, sound designer, and entrepreneur dedicat
 - 🔗 Links: [rocbattle.com/MurdaBeats/links](https://rocbattle.com/MurdaBeats/links)
 - 📧 Email: [MurdaBeatsManagement@gmail.com](mailto:MurdaBeatsManagement@gmail.com)
 
-## Beat Stores
+## 🛒 Beat Stores
+
+<div align="center">
+
+[![BeatStars](https://img.shields.io/badge/BeatStars-MurdaBeats-111111?style=for-the-badge)](https://www.beatstars.com/MurdaBeats)
+[![Traktrain](https://img.shields.io/badge/Traktrain-murdabeats-FF6B35?style=for-the-badge)](https://traktrain.com/murdabeats)
+[![Airbit](https://img.shields.io/badge/Airbit-MurdaBeats-6C5CE7?style=for-the-badge)](https://airbit.com/MurdaBeats)
+
+</div>
 
 - 🎧 BeatStars: [beatstars.com/MurdaBeats](https://www.beatstars.com/MurdaBeats)
 - 🎧 Traktrain: [traktrain.com/murdabeats](https://traktrain.com/murdabeats)
 - 🎧 Airbit: [airbit.com/MurdaBeats](https://airbit.com/MurdaBeats)
+
+## 🤝 Work With Me
+
+For beat licensing, collaborations, and business inquiries, visit a beat store above or contact **MurdaBeatsManagement@gmail.com**.
+
+---
+
+<div align="center">
+
+**MURDABEATS — Hard-hitting production. Professional sound. Built to compete.**
+
+</div>
