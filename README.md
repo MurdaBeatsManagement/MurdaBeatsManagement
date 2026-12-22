@@ -4,7 +4,7 @@
 
 ### Hip-Hop Music Producer • BeatMaker • Beat Battler
 
-**Sound Designer • Entrepreneur**
+**Record Producer 💿 • Sound Designer • Entrepreneur**
 
 **📍 Chicago-Born &nbsp;|&nbsp; Repping Chicago, IL &nbsp;|&nbsp; Proud Father of Four**
 
@@ -33,7 +33,7 @@ Above all, he is a **proud father of four children** — family is the foundatio
 
 - 📍 **Chicago-born** — proudly repping **Chicago, IL**
 - 👨‍👧‍👦 **Proud father of four children**
-- 🎹 **Music Producer, BeatMaker & Beat Battler** known as **MurdaBeats**
+- 🎹 **Music Producer, BeatMaker, Beat Battler & Record Producer 💿** known as **MurdaBeats**
 - 🏆 Rocbattle Veteran · Dirty-South King 6x · Trap King 6x
 - 💼 Sound Designer and Entrepreneur building a professional music brand
 - 🎧 Focused on professional, artist-ready production and sound design
@@ -51,6 +51,7 @@ Above all, he is a **proud father of four children** — family is the foundatio
 <div align="center">
 
 ![Music Producer](https://img.shields.io/badge/Music-Producer-111111?style=for-the-badge)
+![Record Producer](https://img.shields.io/badge/Record-Producer%20%F0%9F%92%BF-333333?style=for-the-badge)
 ![BeatMaker](https://img.shields.io/badge/Beat-Maker-8B0000?style=for-the-badge)
 ![Beat Battler](https://img.shields.io/badge/Beat-Battler-B8860B?style=for-the-badge)
 ![Hip-Hop Production](https://img.shields.io/badge/Hip--Hop-Production-111111?style=for-the-badge)
