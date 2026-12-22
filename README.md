@@ -15,6 +15,8 @@ MurdaBeats is a hip-hop music producer, sound designer, and entrepreneur dedicat
 
 ## Connect
 
+- 📸 Instagram: [@murdabeats](https://www.instagram.com/murdabeats/)
+- 🏆 RocBattle: [rocbattle.com/MurdaBeats](https://rocbattle.com/MurdaBeats)
 - 🔗 Links: [rocbattle.com/MurdaBeats/links](https://rocbattle.com/MurdaBeats/links)
 - 📫 Production and business inquiries: [murdabeatsmgmt@gmail.com](mailto:murdabeatsmgmt@gmail.com)
 
