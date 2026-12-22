@@ -1,12 +1,12 @@
 <div align="center">
 
-# 🎹 MURDABEATS 🎧
+# 🔥 🎹 MURDABEATS 🎧 🔥
 
 ### Hip-Hop Music Producer • Sound Designer • Entrepreneur
 
 **📍 Chicago-Born &nbsp;|&nbsp; Repping Chicago, IL &nbsp;|&nbsp; Proud Father of Four**
 
-**Rocbattle Veteran &nbsp;|&nbsp; Dirty-South King 6x &nbsp;|&nbsp; Trap King 6x**
+**🏆 Rocbattle Veteran &nbsp;|&nbsp; Dirty-South King 6x &nbsp;|&nbsp; Trap King 6x**
 
 [![Chicago](https://img.shields.io/badge/Chicago--Born-Repping%20Chicago%2C%20IL-41B6E6?style=for-the-badge)](https://github.com/MurdaBeatsManagement)
 [![Instagram](https://img.shields.io/badge/Instagram-%40murdabeats-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/murdabeats/)
@@ -19,9 +19,13 @@
 
 ---
 
+> **🔥 The hottest music production online. Period.**
+
 Welcome to the official GitHub profile of **Angel Hernandez**, professionally known as **MurdaBeats**.
 
-**Chicago-born and proudly repping Chicago, Illinois**, MurdaBeats is a hip-hop music producer, sound designer, and entrepreneur dedicated to crafting hard-hitting, memorable production. A Rocbattle veteran, six-time Dirty-South King, and six-time Trap King, he brings competitive experience, discipline, and a producer's ear to every record. Above all, he is a **proud father of four children** — family is the foundation and motivation behind the music and the business.
+**Chicago-born and proudly repping Chicago, Illinois**, MurdaBeats is a hip-hop music producer, sound designer, and entrepreneur crafting hard-hitting, memorable, artist-ready production. A Rocbattle veteran, six-time Dirty-South King, and six-time Trap King, he brings competitive experience, discipline, and a producer's ear to every record.
+
+Above all, he is a **proud father of four children** — family is the foundation and the motivation behind the music and the business.
 
 ## 🎹 About
 
@@ -31,6 +35,13 @@ Welcome to the official GitHub profile of **Angel Hernandez**, professionally kn
 - 🏆 Rocbattle Veteran · Dirty-South King 6x · Trap King 6x
 - 💼 Entrepreneur building a professional music brand
 - 🎧 Focused on professional, artist-ready production and sound design
+
+## 🔥 What I Do
+
+- 🎹 **Music Production** — hip-hop, trap, and Dirty South beats built to compete
+- 🎛️ **Sound Design** — hard-hitting, memorable sound with a producer's ear
+- 🛒 **Beat Licensing** — professional licensing through trusted beat stores
+- 🤝 **Collaborations & Business** — artist-ready production and music business
 
 ## 🛠️ Skills & Expertise
 
@@ -59,7 +70,7 @@ Welcome to the official GitHub profile of **Angel Hernandez**, professionally kn
 - 🏆 **Rocbattle Veteran**
 - 👑 **Dirty-South King — 6x**
 - 👑 **Trap King — 6x**
-- 🎧 Professional, artist-ready production and sound design
+- 🔥 **Professional, artist-ready production and sound design**
 
 ## 🔗 Connect
 
@@ -68,8 +79,8 @@ Welcome to the official GitHub profile of **Angel Hernandez**, professionally kn
 - 𝕏 X: [@MurdaBeatsMgmt](https://x.com/MurdaBeatsMgmt)
 - ▶️ YouTube: [MurdaBeats](https://www.youtube.com/MurdaBeats)
 - 🏆 Rocbattle: [rocbattle.com/MurdaBeats](https://rocbattle.com/MurdaBeats)
-- 🔗 Links: [rocbattle.com/MurdaBeats/links](https://rocbattle.com/MurdaBeats/links)
-- 📧 Email: [MurdaBeatsManagement@gmail.com](mailto:MurdaBeatsManagement@gmail.com)
+- 🔗 All Links: [rocbattle.com/MurdaBeats/links](https://rocbattle.com/MurdaBeats/links)
+- 📧 Email: [murdabeatsmgmt@gmail.com](mailto:murdabeatsmgmt@gmail.com)
 
 ## 🛒 Beat Stores
 
@@ -87,12 +98,21 @@ Welcome to the official GitHub profile of **Angel Hernandez**, professionally kn
 
 ## 🤝 Work With Me
 
-For beat licensing, collaborations, and business inquiries, visit a beat store above or contact **MurdaBeatsManagement@gmail.com**.
+For **beat licensing, collaborations, and business inquiries**, shop a beat store above or get in touch:
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-murdabeatsmgmt%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:murdabeatsmgmt@gmail.com)
+[![All Links](https://img.shields.io/badge/All%20Links-rocbattle.com%2FMurdaBeats%2Flinks-B8860B?style=for-the-badge)](https://rocbattle.com/MurdaBeats/links)
+
+</div>
 
 ---
 
 <div align="center">
 
-**MURDABEATS — Chicago-born. Proud father of four. Hard-hitting production. Professional sound. Built to compete.**
+### 🔥 MURDABEATS 🔥
+
+**Chicago-born. Proud father of four. Hard-hitting production. Professional sound. Built to compete.**
 
 </div>
