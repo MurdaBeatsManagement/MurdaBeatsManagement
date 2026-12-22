@@ -1,16 +1,23 @@
-## Hi there 👋
+# MurdaBeats
 
-<!--
-**MurdaBeatsManagement/MurdaBeatsManagement** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Hip-Hop Music Producer | Rocbattle Veteran | TrapKing 6x | Entrepreneur**
 
-Here are some ideas to get you started:
+Welcome to the official GitHub profile of **Angel Hernandez**, professionally known as **MurdaBeats**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+MurdaBeats is a hip-hop music producer and entrepreneur dedicated to crafting hard-hitting, memorable production. A Rocbattle veteran and six-time TrapKing, he brings competitive experience, discipline, and a producer's ear to every record.
+
+## About
+
+- 🎹 Hip-hop music producer known as **MurdaBeats**
+- 🏆 Rocbattle Veteran · TrapKing 6x
+- 💼 Entrepreneur and proud father
+- 🎧 Focused on professional, artist-ready production
+
+## Connect
+
+- 🔗 Links: [rocbattle.com/MurdaBeats/links](https://rocbattle.com/MurdaBeats/links)
+- 📫 Production and business inquiries: [murdabeatsmgmt@gmail.com](mailto:murdabeatsmgmt@gmail.com)
+
+---
+
+*MurdaBeats — production with purpose.*
